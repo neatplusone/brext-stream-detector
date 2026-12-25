@@ -1,6 +1,6 @@
 ## The Stream Detector PLUS
 
-<a href="https://go8.eu/app/stream-detector-plus"><img src=".github/go8-firefox.svg" alt="Download from go8 for Firefox" height="48"></a>
+<a href="https://go8.eu/app/stream-detector-plus"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
 
 ### What is this?
 
@@ -26,7 +26,7 @@ Enhanced fork of [54ac/stream-detector](https://github.com/54ac/stream-detector)
 
 ### Where can I download this?
 
-- [go8](https://go8.eu/app/stream-detector-plus) (Firefox)
+- [go8](https://go8.eu/app/stream-detector-plus) (Firefox and Chromium)
 - [The Firefox Addons (AMO) listing.](https://addons.mozilla.org/en-US/firefox/addon/the-stream-detector-plus/)
 - [The Chrome Web Store listing.](https://chrome.google.com/webstore/detail/jlckmaonnkacoebmnlehgkpjgomfileb)
 - [The GitHub releases page.](https://github.com/dw5/stream-detector/releases)
