@@ -1,5 +1,7 @@
 ## The Stream Detector PLUS
 
+<a href="https://go8.eu/app/stream-detector-plus"><img src=".github/go8-firefox.svg" alt="Download from go8 for Firefox" height="48"></a>
+
 ### What is this?
 
 This is a ***Firefox*** addon written in JavaScript which provides an easy way to keep track of URLs to playlists and subtitles used by Apple HLS, Adobe HDS, MPEG-DASH, and Microsoft Smooth Streaming streams as well as download video/audio files directly and monitor any other file extensions and Content-Type headers.
@@ -24,6 +26,7 @@ Enhanced fork of [54ac/stream-detector](https://github.com/54ac/stream-detector)
 
 ### Where can I download this?
 
+- [go8](https://go8.eu/app/stream-detector-plus) (Firefox)
 - [The Firefox Addons (AMO) listing.](https://addons.mozilla.org/en-US/firefox/addon/the-stream-detector-plus/)
 - [The Chrome Web Store listing.](https://chrome.google.com/webstore/detail/jlckmaonnkacoebmnlehgkpjgomfileb)
 - [The GitHub releases page.](https://github.com/dw5/stream-detector/releases)
