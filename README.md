@@ -1,6 +1,6 @@
 ## The Stream Detector PLUS
 
-<a href="https://go8.eu/app/stream-detector-plus"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+<a href="https://go8.eu/app/stream-detector-plus"><img src="https://go8.eu/badge/stream-detector-plus.svg" alt="Download from go8" height="48"></a>
 
 ### What is this?
 
