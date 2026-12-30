@@ -582,9 +582,14 @@ const deleteURL = async (message) => {
 		}
 	});
 
-	chrome.commands.onCommand.addListener((cmd) => {
+	chrome.commands.onCommand.addListener((cmd, tab) => {
 		if (cmd === "open-popup") chrome.browserAction.openPopup();
-		if (cmd === "open-sidebar") chrome.sidebarAction.open();
+		if (cmd === "open-sidebar") {
+			// Firefox has a sidebar, Chromium browsers a side panel
+			if (chrome.sidebarAction) chrome.sidebarAction.open();
+			else if (chrome.sidePanel?.open && tab)
+				chrome.sidePanel.open({ windowId: tab.windowId });
+		}
 	});
 
 	// workaround to detect popup close and manage badge text

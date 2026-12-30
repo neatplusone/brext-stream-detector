@@ -1,6 +1,6 @@
 {
 	"name": "The Stream Detector PLUS",
-	"version": "2.13.0",
+	"version": "2.13.1",
 	"description": "__MSG_extText__",
 	"manifest_version": 3,
 	"default_locale": "en",
@@ -8,6 +8,7 @@
 		"clipboardWrite",
 		"downloads",
 		"notifications",
+		"sidePanel",
 		"storage",
 		"tabs",
 		"webRequest"
@@ -29,6 +30,9 @@
 		"open-sidebar": {
 			"description": "__MSG_openSidebar__"
 		}
+	},
+	"side_panel": {
+		"default_path": "sidebar.html"
 	},
 	"options_ui": {
 		"page": "options.html"
